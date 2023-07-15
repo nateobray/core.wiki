@@ -1,5 +1,3 @@
-Absolutely, I'd be happy to help you write some "Getting Started" documentation. Based on the classes and interfaces we've reviewed, here is a simple guide to get developers started with this PHP framework:
-
 # Getting Started with the Obray PHP Framework
 
 ## Introduction
